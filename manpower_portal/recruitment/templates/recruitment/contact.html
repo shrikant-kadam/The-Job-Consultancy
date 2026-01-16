@@ -1,0 +1,24 @@
+{% extends 'recruitment/base.html' %}
+{% block content %}
+
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" class="small-input" placeholder="Name" required> 
+        <input type="email" class="small-input" placeholder="Email" required>
+        <input type="text" class="small-input" placeholder="Phone" required>
+        <textarea class="small-input" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+        <!-- <p id="successMessage" style="display:none; color:green; margin-top:10px;">
+        ✅ Thank you! Your message has been sent successfully.
+        </p> -->
+        <div id="successMessage">
+            ✅ Thank you! Your message has been sent successfully.
+        </div>
+    </form>
+
+    <br><br>
+    <p><b>Address:</b> Pune, Maharashtra, India</p>
+    <p><b>Email:</b> info@manpowerindia.com</p>
+    <p><b>Phone:</b> +91 9970945026</p>
+
+{% endblock %}

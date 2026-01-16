@@ -1,0 +1,42 @@
+{% extends 'recruitment/base.html' %}
+
+{% block content %}
+<section class="hero">
+    <h1>Trusted Manpower & Recruitment Solutions in India</h1>
+    <p>
+        We provide reliable IT & Non-IT manpower solutions across India,
+        helping businesses grow with the right talent.
+    </p>
+    <div class="hero-buttons">
+        <a href="/contact/" class="btn-primary">Hire Talent</a>
+        <!-- <a href="{% url 'contact' %}">Hire Talent</a> -->
+        <a href="/contact/" class="btn-secondary">Submit Resume</a>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-title">
+        <h2>Our Core Services</h2>
+        <p>End-to-end manpower and staffing solutions</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Permanent Recruitment</h3>
+            <p>End-to-end hiring solutions for long-term business growth.</p>
+        </div>
+        <div class="card">
+            <h3>Contract Staffing</h3>
+            <p>Flexible workforce solutions tailored to project needs.</p>
+        </div>
+        <div class="card">
+            <h3>Temporary Manpower</h3>
+            <p>Skilled & unskilled manpower supply across industries.</p>
+        </div>
+        <div class="card">
+            <h3>Payroll & Compliance</h3>
+            <p>PF, ESI, statutory compliance & payroll management.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

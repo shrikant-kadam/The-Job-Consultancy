@@ -1,0 +1,317 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+    background: #F8FAFC;
+    color: #111827;
+    line-height: 1.7;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0F172A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.navbar nav a {
+    color: #E5E7EB;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #22C55E;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    background: linear-gradient(
+        rgba(15,23,42,0.85),
+        rgba(15,23,42,0.85)
+    ),
+    url("/static/images/hero-bg.jpg") center/cover no-repeat;
+
+    padding: 120px 8%;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: 800;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 18px;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #E5E7EB;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 14px 34px;
+    margin: 10px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* CTA Buttons */
+.btn-primary {
+    background: #1c52a4;
+    color: #FFFFFF;
+    border: 2px solid #18915f;
+}
+
+.btn-primary:hover {
+    background: #FFFFFF;
+    color: #0F172A;
+}
+
+.btn-secondary {
+    background: #1c52a4;
+    border: 2px solid #18915f;
+    color: #FFFFFF;
+}
+
+.btn-secondary:hover {
+    background: #FFFFFF;
+    color: #0F172A;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.section-title p {
+    margin-top: 10px;
+    color: #6B7280;
+}
+
+/* =========================
+   GRID / CARDS
+========================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 36px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(15,23,42,0.12);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #2563EB;
+}
+
+.card p {
+    color: #4B5563;
+    font-size: 15px;
+}
+
+/* =========================
+   STATS / HIGHLIGHTS
+========================= */
+.stats {
+    background: #0F172A;
+    color: #FFFFFF;
+}
+
+.stats .card {
+    background: transparent;
+    box-shadow: none;
+    text-align: center;
+}
+
+.stats h3 {
+    font-size: 34px;
+    color: #22C55E;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1px solid #CBD5E1;
+    font-size: 14px;
+    height: auto;
+    
+}
+
+form button {
+    background: #2563EB;
+    color: #FFFFFF;
+    padding: 14px 34px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+form button:hover {
+    background: #1D4ED8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: #020617;
+    color: #CBD5E1;
+    text-align: center;
+    padding: 30px 8%;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+
+
+/* =========================
+   ANIMATION
+========================= */
+/* .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+} */
+
+/* =========================
+   MOBILE NAV
+========================= */
+.menu-icon {
+    display: none;
+    font-size: 26px;
+    color: white;
+    cursor: pointer;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .navbar nav {
+        position: absolute;
+        top: 65px;
+        left: 0;
+        background: #0F172A;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+
+    .navbar nav a {
+        margin: 12px 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+#successMessage {
+    display: none;
+    background: #ECFDF5;
+    color: #065F46;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 520px;
+}
+
+.small-input {
+    display: block;          /* forces new line */
+    width: 520px;
+    padding: 8px 10px;
+    margin-bottom: 12px;     /* space between inputs */
+    font-size: 14px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;   /* space between links */
+    justify-content: center;  /* centers horizontally */
+    align-items: center;      /* centers vertically */
+}

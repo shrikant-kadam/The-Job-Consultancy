@@ -1,0 +1,118 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="description" content="Trusted manpower provider & recruitment consultancy in India offering IT & non-IT staffing, contract hiring, payroll & compliance services.">
+    <meta name="keywords" content="Manpower Consultancy India, Recruitment Agency, Contract Staffing, Payroll Services, IT Hiring">
+    <meta name="author" content="Your Company Name">
+
+    <meta property="og:title" content="Trusted Manpower & Recruitment Solutions in India">
+    <meta property="og:description" content="Professional manpower and staffing solutions for IT, manufacturing & MSMEs across India.">
+    <meta property="og:type" content="website">
+
+
+    <meta charset="UTF-8">
+    <title>Manpower Consultancy | India</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Trusted manpower and recruitment consultancy in India for IT and Non-IT hiring.">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<div class="card fade-in">
+
+
+    <body>
+        <header class="navbar">
+            <div class="navbar">
+                <div class="logo">The Job Consultancy</div>
+                <input type="checkbox" id="menu-toggle">
+                <label for="menu-toggle" class="menu-icon">☰</label>
+
+                <nav>
+                    <a href="/">Home</a>
+                    <a href="/about/">About</a>
+                    <a href="/services/">Services</a>
+                    <a href="/industries/">Industries</a>
+                    <a href="/contact/">Contact</a>
+                </nav>
+            </div>
+
+        </header>
+
+        <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-grid">
+                <div>
+                    <h4>ManpowerPro</h4>
+                    <p>Professional recruitment & manpower solutions across India.</p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <nav class="nav-links">
+                        <a href="/about/">About</a>
+                        <a href="/services/">Services</a>
+                        <a href="/contact/">Contact</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <h4>Contact</h4>
+                    <p>Pune, Maharashtra</p>
+                    <p>Email: info@manpowerpro.in</p>
+                    <p>Phone: +91 9970945026</p>
+                </div>
+                
+            </div>
+            <p class="copyright">© 2026 ManpowerPro India. All rights reserved.</p>
+        </footer>
+
+        <script>
+            document.addEventListener("scroll", () => {
+                document.querySelectorAll(".fade-in").forEach(el => {
+                    const position = el.getBoundingClientRect().top;
+                    if (position < window.innerHeight - 100) {
+                        el.classList.add("show");
+                    }
+                });
+            });
+        </script>
+<!-- 
+        <script>
+            document.getElementById("contactForm").addEventListener("submit", function(e) {
+                e.preventDefault(); // stop page reload
+
+                document.getElementById("successMessage").style.display = "block";
+
+                this.reset(); // clear form
+            });
+        </script> -->
+
+        <script>
+            const form = document.getElementById("contactForm");
+            const msg = document.getElementById("successMessage");
+
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();
+
+                msg.style.display = "block";
+                this.reset();
+            });
+
+            // hide message on click anywhere
+            document.addEventListener("click", function(e) {
+                if (!msg.contains(e.target) && !form.contains(e.target)) {
+                    msg.style.display = "none";
+                }
+            });
+        </script>
+
+
+    </body>
+</html>
